@@ -1,0 +1,849 @@
+{
+  "scores": {
+    "model": 0.7364750000000029,
+    "baseline": 1.5303333333333327
+  },
+  "wins": 8,
+  "rows": [
+    {
+      "year": 1992,
+      "month": 1,
+      "observed": 355.9,
+      "baseline": 354.675,
+      "model": 356.3711666666667
+    },
+    {
+      "year": 1992,
+      "month": 2,
+      "observed": 356.68,
+      "baseline": 355.65,
+      "model": 357.34616666666665
+    },
+    {
+      "year": 1992,
+      "month": 3,
+      "observed": 357.9,
+      "baseline": 357.2,
+      "model": 358.89616666666666
+    },
+    {
+      "year": 1992,
+      "month": 4,
+      "observed": 359.075,
+      "baseline": 358.6,
+      "model": 360.2961666666667
+    },
+    {
+      "year": 1992,
+      "month": 5,
+      "observed": 359.54,
+      "baseline": 359.25,
+      "model": 360.94616666666667
+    },
+    {
+      "year": 1992,
+      "month": 6,
+      "observed": 359.125,
+      "baseline": 358.18,
+      "model": 359.8761666666667
+    },
+    {
+      "year": 1992,
+      "month": 7,
+      "observed": 357.0,
+      "baseline": 356.05,
+      "model": 357.7461666666667
+    },
+    {
+      "year": 1992,
+      "month": 8,
+      "observed": 354.86,
+      "baseline": 353.86,
+      "model": 355.5561666666667
+    },
+    {
+      "year": 1992,
+      "month": 9,
+      "observed": 353.025,
+      "baseline": 352.125,
+      "model": 353.82116666666667
+    },
+    {
+      "year": 1992,
+      "month": 10,
+      "observed": 353.42,
+      "baseline": 352.25,
+      "model": 353.94616666666667
+    },
+    {
+      "year": 1992,
+      "month": 11,
+      "observed": 354.2,
+      "baseline": 353.74,
+      "model": 355.4361666666667
+    },
+    {
+      "year": 1992,
+      "month": 12,
+      "observed": 355.35,
+      "baseline": 355.025,
+      "model": 356.72116666666665
+    },
+    {
+      "year": 1993,
+      "month": 1,
+      "observed": 356.68,
+      "baseline": 355.9,
+      "model": 357.3856666666666
+    },
+    {
+      "year": 1993,
+      "month": 2,
+      "observed": 357.175,
+      "baseline": 356.68,
+      "model": 358.16566666666665
+    },
+    {
+      "year": 1993,
+      "month": 3,
+      "observed": 358.425,
+      "baseline": 357.9,
+      "model": 359.3856666666666
+    },
+    {
+      "year": 1993,
+      "month": 4,
+      "observed": 359.325,
+      "baseline": 359.075,
+      "model": 360.56066666666663
+    },
+    {
+      "year": 1993,
+      "month": 5,
+      "observed": 360.18,
+      "baseline": 359.54,
+      "model": 361.02566666666667
+    },
+    {
+      "year": 1993,
+      "month": 6,
+      "observed": 359.5,
+      "baseline": 359.125,
+      "model": 360.61066666666665
+    },
+    {
+      "year": 1993,
+      "month": 7,
+      "observed": 357.42,
+      "baseline": 357.0,
+      "model": 358.48566666666665
+    },
+    {
+      "year": 1993,
+      "month": 8,
+      "observed": 355.325,
+      "baseline": 354.86,
+      "model": 356.34566666666666
+    },
+    {
+      "year": 1993,
+      "month": 9,
+      "observed": 353.775,
+      "baseline": 353.025,
+      "model": 354.5106666666666
+    },
+    {
+      "year": 1993,
+      "month": 10,
+      "observed": 354.06,
+      "baseline": 353.42,
+      "model": 354.90566666666666
+    },
+    {
+      "year": 1993,
+      "month": 11,
+      "observed": 355.35,
+      "baseline": 354.2,
+      "model": 355.68566666666663
+    },
+    {
+      "year": 1993,
+      "month": 12,
+      "observed": 356.775,
+      "baseline": 355.35,
+      "model": 356.83566666666667
+    },
+    {
+      "year": 1994,
+      "month": 1,
+      "observed": 358.32,
+      "baseline": 356.68,
+      "model": 357.78991666666667
+    },
+    {
+      "year": 1994,
+      "month": 2,
+      "observed": 358.9,
+      "baseline": 357.175,
+      "model": 358.2849166666667
+    },
+    {
+      "year": 1994,
+      "month": 3,
+      "observed": 359.925,
+      "baseline": 358.425,
+      "model": 359.5349166666667
+    },
+    {
+      "year": 1994,
+      "month": 4,
+      "observed": 361.22,
+      "baseline": 359.325,
+      "model": 360.43491666666665
+    },
+    {
+      "year": 1994,
+      "month": 5,
+      "observed": 361.65,
+      "baseline": 360.18,
+      "model": 361.28991666666667
+    },
+    {
+      "year": 1994,
+      "month": 6,
+      "observed": 360.9,
+      "baseline": 359.5,
+      "model": 360.60991666666666
+    },
+    {
+      "year": 1994,
+      "month": 7,
+      "observed": 359.46,
+      "baseline": 357.42,
+      "model": 358.5299166666667
+    },
+    {
+      "year": 1994,
+      "month": 8,
+      "observed": 357.375,
+      "baseline": 355.325,
+      "model": 356.43491666666665
+    },
+    {
+      "year": 1994,
+      "month": 9,
+      "observed": 355.92499999999995,
+      "baseline": 353.775,
+      "model": 354.88491666666664
+    },
+    {
+      "year": 1994,
+      "month": 10,
+      "observed": 356.02,
+      "baseline": 354.06,
+      "model": 355.16991666666667
+    },
+    {
+      "year": 1994,
+      "month": 11,
+      "observed": 357.575,
+      "baseline": 355.35,
+      "model": 356.4599166666667
+    },
+    {
+      "year": 1994,
+      "month": 12,
+      "observed": 359.06,
+      "baseline": 356.775,
+      "model": 357.88491666666664
+    },
+    {
+      "year": 1995,
+      "month": 1,
+      "observed": 359.975,
+      "baseline": 358.32,
+      "model": 359.51741666666663
+    },
+    {
+      "year": 1995,
+      "month": 2,
+      "observed": 360.925,
+      "baseline": 358.9,
+      "model": 360.0974166666666
+    },
+    {
+      "year": 1995,
+      "month": 3,
+      "observed": 361.575,
+      "baseline": 359.925,
+      "model": 361.12241666666665
+    },
+    {
+      "year": 1995,
+      "month": 4,
+      "observed": 363.36,
+      "baseline": 361.22,
+      "model": 362.41741666666667
+    },
+    {
+      "year": 1995,
+      "month": 5,
+      "observed": 363.7,
+      "baseline": 361.65,
+      "model": 362.8474166666666
+    },
+    {
+      "year": 1995,
+      "month": 6,
+      "observed": 363.25,
+      "baseline": 360.9,
+      "model": 362.0974166666666
+    },
+    {
+      "year": 1995,
+      "month": 7,
+      "observed": 361.8,
+      "baseline": 359.46,
+      "model": 360.6574166666666
+    },
+    {
+      "year": 1995,
+      "month": 8,
+      "observed": 359.375,
+      "baseline": 357.375,
+      "model": 358.57241666666664
+    },
+    {
+      "year": 1995,
+      "month": 9,
+      "observed": 358.0,
+      "baseline": 355.92499999999995,
+      "model": 357.1224166666666
+    },
+    {
+      "year": 1995,
+      "month": 10,
+      "observed": 357.85,
+      "baseline": 356.02,
+      "model": 357.2174166666666
+    },
+    {
+      "year": 1995,
+      "month": 11,
+      "observed": 359.475,
+      "baseline": 357.575,
+      "model": 358.77241666666663
+    },
+    {
+      "year": 1995,
+      "month": 12,
+      "observed": 360.7,
+      "baseline": 359.06,
+      "model": 360.25741666666664
+    },
+    {
+      "year": 1996,
+      "month": 1,
+      "observed": 362.025,
+      "baseline": 359.975,
+      "model": 361.31325000000004
+    },
+    {
+      "year": 1996,
+      "month": 2,
+      "observed": 363.175,
+      "baseline": 360.925,
+      "model": 362.26325
+    },
+    {
+      "year": 1996,
+      "month": 3,
+      "observed": 364.06,
+      "baseline": 361.575,
+      "model": 362.91325
+    },
+    {
+      "year": 1996,
+      "month": 4,
+      "observed": 364.7,
+      "baseline": 363.36,
+      "model": 364.69825000000003
+    },
+    {
+      "year": 1996,
+      "month": 5,
+      "observed": 365.325,
+      "baseline": 363.7,
+      "model": 365.03825
+    },
+    {
+      "year": 1996,
+      "month": 6,
+      "observed": 364.88,
+      "baseline": 363.25,
+      "model": 364.58825
+    },
+    {
+      "year": 1996,
+      "month": 7,
+      "observed": 363.475,
+      "baseline": 361.8,
+      "model": 363.13825
+    },
+    {
+      "year": 1996,
+      "month": 8,
+      "observed": 361.32,
+      "baseline": 359.375,
+      "model": 360.71325
+    },
+    {
+      "year": 1996,
+      "month": 9,
+      "observed": 359.4,
+      "baseline": 358.0,
+      "model": 359.33825
+    },
+    {
+      "year": 1996,
+      "month": 10,
+      "observed": 359.625,
+      "baseline": 357.85,
+      "model": 359.18825000000004
+    },
+    {
+      "year": 1996,
+      "month": 11,
+      "observed": 360.74,
+      "baseline": 359.475,
+      "model": 360.81325000000004
+    },
+    {
+      "year": 1996,
+      "month": 12,
+      "observed": 362.375,
+      "baseline": 360.7,
+      "model": 362.03825
+    },
+    {
+      "year": 1997,
+      "month": 1,
+      "observed": 363.125,
+      "baseline": 362.025,
+      "model": 363.43325
+    },
+    {
+      "year": 1997,
+      "month": 2,
+      "observed": 363.875,
+      "baseline": 363.175,
+      "model": 364.58325
+    },
+    {
+      "year": 1997,
+      "month": 3,
+      "observed": 364.56,
+      "baseline": 364.06,
+      "model": 365.46825
+    },
+    {
+      "year": 1997,
+      "month": 4,
+      "observed": 366.325,
+      "baseline": 364.7,
+      "model": 366.10825
+    },
+    {
+      "year": 1997,
+      "month": 5,
+      "observed": 366.68,
+      "baseline": 365.325,
+      "model": 366.73325
+    },
+    {
+      "year": 1997,
+      "month": 6,
+      "observed": 365.475,
+      "baseline": 364.88,
+      "model": 366.28825
+    },
+    {
+      "year": 1997,
+      "month": 7,
+      "observed": 364.375,
+      "baseline": 363.475,
+      "model": 364.88325000000003
+    },
+    {
+      "year": 1997,
+      "month": 8,
+      "observed": 362.46000000000004,
+      "baseline": 361.32,
+      "model": 362.72825
+    },
+    {
+      "year": 1997,
+      "month": 9,
+      "observed": 360.15,
+      "baseline": 359.4,
+      "model": 360.80825
+    },
+    {
+      "year": 1997,
+      "month": 10,
+      "observed": 360.75,
+      "baseline": 359.625,
+      "model": 361.03325
+    },
+    {
+      "year": 1997,
+      "month": 11,
+      "observed": 362.38,
+      "baseline": 360.74,
+      "model": 362.14825
+    },
+    {
+      "year": 1997,
+      "month": 12,
+      "observed": 364.25,
+      "baseline": 362.375,
+      "model": 363.78325
+    },
+    {
+      "year": 1998,
+      "month": 1,
+      "observed": 365.34000000000003,
+      "baseline": 363.125,
+      "model": 364.5971666666667
+    },
+    {
+      "year": 1998,
+      "month": 2,
+      "observed": 366.2,
+      "baseline": 363.875,
+      "model": 365.3471666666667
+    },
+    {
+      "year": 1998,
+      "month": 3,
+      "observed": 367.375,
+      "baseline": 364.56,
+      "model": 366.0321666666667
+    },
+    {
+      "year": 1998,
+      "month": 4,
+      "observed": 368.525,
+      "baseline": 366.325,
+      "model": 367.79716666666667
+    },
+    {
+      "year": 1998,
+      "month": 5,
+      "observed": 369.14,
+      "baseline": 366.68,
+      "model": 368.1521666666667
+    },
+    {
+      "year": 1998,
+      "month": 6,
+      "observed": 368.75,
+      "baseline": 365.475,
+      "model": 366.9471666666667
+    },
+    {
+      "year": 1998,
+      "month": 7,
+      "observed": 367.6,
+      "baseline": 364.375,
+      "model": 365.8471666666667
+    },
+    {
+      "year": 1998,
+      "month": 8,
+      "observed": 365.72,
+      "baseline": 362.46000000000004,
+      "model": 363.9321666666667
+    },
+    {
+      "year": 1998,
+      "month": 9,
+      "observed": 363.925,
+      "baseline": 360.15,
+      "model": 361.62216666666666
+    },
+    {
+      "year": 1998,
+      "month": 10,
+      "observed": 364.32,
+      "baseline": 360.75,
+      "model": 362.2221666666667
+    },
+    {
+      "year": 1998,
+      "month": 11,
+      "observed": 365.55,
+      "baseline": 362.38,
+      "model": 363.8521666666667
+    },
+    {
+      "year": 1998,
+      "month": 12,
+      "observed": 366.925,
+      "baseline": 364.25,
+      "model": 365.7221666666667
+    },
+    {
+      "year": 1999,
+      "month": 1,
+      "observed": 368.12,
+      "baseline": 365.34000000000003,
+      "model": 367.26300000000003
+    },
+    {
+      "year": 1999,
+      "month": 2,
+      "observed": 368.85,
+      "baseline": 366.2,
+      "model": 368.123
+    },
+    {
+      "year": 1999,
+      "month": 3,
+      "observed": 369.6,
+      "baseline": 367.375,
+      "model": 369.298
+    },
+    {
+      "year": 1999,
+      "month": 4,
+      "observed": 370.975,
+      "baseline": 368.525,
+      "model": 370.448
+    },
+    {
+      "year": 1999,
+      "month": 5,
+      "observed": 370.84000000000003,
+      "baseline": 369.14,
+      "model": 371.063
+    },
+    {
+      "year": 1999,
+      "month": 6,
+      "observed": 370.25,
+      "baseline": 368.75,
+      "model": 370.673
+    },
+    {
+      "year": 1999,
+      "month": 7,
+      "observed": 369.0,
+      "baseline": 367.6,
+      "model": 369.523
+    },
+    {
+      "year": 1999,
+      "month": 8,
+      "observed": 366.7,
+      "baseline": 365.72,
+      "model": 367.64300000000003
+    },
+    {
+      "year": 1999,
+      "month": 9,
+      "observed": 364.675,
+      "baseline": 363.925,
+      "model": 365.848
+    },
+    {
+      "year": 1999,
+      "month": 10,
+      "observed": 365.14,
+      "baseline": 364.32,
+      "model": 366.243
+    },
+    {
+      "year": 1999,
+      "month": 11,
+      "observed": 366.65,
+      "baseline": 365.55,
+      "model": 367.473
+    },
+    {
+      "year": 1999,
+      "month": 12,
+      "observed": 367.9,
+      "baseline": 366.925,
+      "model": 368.848
+    },
+    {
+      "year": 2000,
+      "month": 1,
+      "observed": 369.02,
+      "baseline": 368.12,
+      "model": 369.99283333333335
+    },
+    {
+      "year": 2000,
+      "month": 2,
+      "observed": 369.375,
+      "baseline": 368.85,
+      "model": 370.72283333333337
+    },
+    {
+      "year": 2000,
+      "month": 3,
+      "observed": 370.4,
+      "baseline": 369.6,
+      "model": 371.47283333333337
+    },
+    {
+      "year": 2000,
+      "month": 4,
+      "observed": 371.54,
+      "baseline": 370.975,
+      "model": 372.84783333333337
+    },
+    {
+      "year": 2000,
+      "month": 5,
+      "observed": 371.65,
+      "baseline": 370.84000000000003,
+      "model": 372.7128333333334
+    },
+    {
+      "year": 2000,
+      "month": 6,
+      "observed": 371.625,
+      "baseline": 370.25,
+      "model": 372.12283333333335
+    },
+    {
+      "year": 2000,
+      "month": 7,
+      "observed": 369.94,
+      "baseline": 369.0,
+      "model": 370.87283333333335
+    },
+    {
+      "year": 2000,
+      "month": 8,
+      "observed": 367.95,
+      "baseline": 366.7,
+      "model": 368.57283333333334
+    },
+    {
+      "year": 2000,
+      "month": 9,
+      "observed": 366.53999999999996,
+      "baseline": 364.675,
+      "model": 366.54783333333336
+    },
+    {
+      "year": 2000,
+      "month": 10,
+      "observed": 366.725,
+      "baseline": 365.14,
+      "model": 367.01283333333333
+    },
+    {
+      "year": 2000,
+      "month": 11,
+      "observed": 368.125,
+      "baseline": 366.65,
+      "model": 368.5228333333333
+    },
+    {
+      "year": 2000,
+      "month": 12,
+      "observed": 369.44,
+      "baseline": 367.9,
+      "model": 369.7728333333333
+    },
+    {
+      "year": 2001,
+      "month": 1,
+      "observed": 370.175,
+      "baseline": 369.02,
+      "model": 370.72575
+    },
+    {
+      "year": 2001,
+      "month": 2,
+      "observed": 371.325,
+      "baseline": 369.375,
+      "model": 371.08075
+    },
+    {
+      "year": 2001,
+      "month": 3,
+      "observed": 372.06,
+      "baseline": 370.4,
+      "model": 372.10575
+    },
+    {
+      "year": 2001,
+      "month": 4,
+      "observed": 372.775,
+      "baseline": 371.54,
+      "model": 373.24575000000004
+    },
+    {
+      "year": 2001,
+      "month": 5,
+      "observed": 373.79999999999995,
+      "baseline": 371.65,
+      "model": 373.35575
+    },
+    {
+      "year": 2001,
+      "month": 6,
+      "observed": 373.06,
+      "baseline": 371.625,
+      "model": 373.33075
+    },
+    {
+      "year": 2001,
+      "month": 7,
+      "observed": 371.3,
+      "baseline": 369.94,
+      "model": 371.64575
+    },
+    {
+      "year": 2001,
+      "month": 8,
+      "observed": 369.425,
+      "baseline": 367.95,
+      "model": 369.65575
+    },
+    {
+      "year": 2001,
+      "month": 9,
+      "observed": 367.88,
+      "baseline": 366.53999999999996,
+      "model": 368.24575
+    },
+    {
+      "year": 2001,
+      "month": 10,
+      "observed": 368.05,
+      "baseline": 366.725,
+      "model": 368.43075000000005
+    },
+    {
+      "year": 2001,
+      "month": 11,
+      "observed": 369.375,
+      "baseline": 368.125,
+      "model": 369.83075
+    },
+    {
+      "year": 2001,
+      "month": 12,
+      "observed": 371.02,
+      "baseline": 369.44,
+      "model": 371.14575
+    }
+  ]
+}
